@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+instance/
+*.db
+# training data & checkpoints (large)
+datasets/
+notebooks/data/
+notebooks/checkpoints/
+*.pt
+*.pth
+# trained model files go in models/ – keep them out of git unless you want to (they're ~16 MB)
+models/*.onnx
+models/*.onnx.data

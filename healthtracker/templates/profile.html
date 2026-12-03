@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Profile · Health Tracker{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <form class="card form" method="post">
+    <h2>Your profile</h2>
+    <label>Name<input name="name" value="{{ p.name or '' }}" autocomplete="name"></label>
+    <fieldset class="row">
+      <legend>Sex (used for the BMR formula)</legend>
+      <label class="inline"><input type="radio" name="sex" value="male" {{ 'checked' if p.sex == 'male' }}> Male</label>
+      <label class="inline"><input type="radio" name="sex" value="female" {{ 'checked' if p.sex == 'female' }}> Female</label>
+    </fieldset>
+    <div class="row">
+      <label>Age<input type="number" name="age" min="13" max="120" value="{{ p.age or '' }}" required></label>
+      <label>Height (cm)<input type="number" name="height_cm" step="0.1" min="100" max="250" value="{{ p.height_cm or '' }}" required></label>
+      <label>Weight (kg)<input type="number" name="weight_kg" step="0.1" min="20" max="400" value="{{ p.weight_kg or '' }}" required></label>
+    </div>
+    <label>Activity level
+      <select name="activity">
+        {% for key, (factor, label) in activity_levels.items() %}
+          <option value="{{ key }}" {{ 'selected' if p.activity == key }}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Goal
+      <select name="goal">
+        {% for key, (adj, label) in goals.items() %}
+          <option value="{{ key }}" {{ 'selected' if (p.goal or 'maintain') == key }}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Custom daily calorie target (optional)
+      <input type="number" name="calorie_override" min="800" max="8000" value="{{ p.calorie_override or '' }}" placeholder="Leave empty to use the calculated target">
+    </label>
+    <button class="btn">Save profile</button>
+  </form>
+
+  <div class="card">
+    <h2>Your daily targets</h2>
+    <dl class="stats">
+      <div><dt>Calories</dt><dd class="num">{{ targets.calories }} kcal</dd></div>
+      <div><dt>Protein</dt><dd class="num">{{ targets.protein_g }} g</dd></div>
+      <div><dt>Carbs</dt><dd class="num">{{ targets.carbs_g }} g</dd></div>
+      <div><dt>Fat</dt><dd class="num">{{ targets.fat_g }} g</dd></div>
+      <div><dt>Water</dt><dd class="num">{{ targets.water_ml }} ml</dd></div>
+      {% if targets.bmi %}<div><dt>BMI</dt><dd class="num">{{ targets.bmi }} <small>({{ targets.bmi_category }})</small></dd></div>{% endif %}
+      {% if targets.bmr %}<div><dt>BMR</dt><dd class="num">{{ targets.bmr }} kcal</dd></div>{% endif %}
+      {% if targets.tdee %}<div><dt>TDEE</dt><dd class="num">{{ targets.tdee }} kcal</dd></div>{% endif %}
+    </dl>
+    <p class="muted small">
+      BMR uses the Mifflin-St Jeor equation; TDEE multiplies it by your activity level, then your goal
+      adds or subtracts calories. Macros are split 25% protein / 45% carbs / 30% fat.
+      These are estimates — not medical advice.
+    </p>
+  </div>
+</section>
+{% endblock %}

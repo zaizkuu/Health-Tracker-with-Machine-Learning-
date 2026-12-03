@@ -1,0 +1,1175 @@
+{
+ "_note": "Approximate nutrition per typical serving. Values are estimates based on common restaurant/home portions and vary by recipe. Edit freely; keys in the 'food101' set must match the classifier's labels.",
+ "foods": {
+  "apple_pie": {
+   "name": "Apple pie",
+   "serving": "1 slice",
+   "grams": 125,
+   "kcal": 300,
+   "protein_g": 3,
+   "carbs_g": 43,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "baby_back_ribs": {
+   "name": "Baby back ribs",
+   "serving": "1/2 rack",
+   "grams": 300,
+   "kcal": 780,
+   "protein_g": 58,
+   "carbs_g": 20,
+   "fat_g": 52,
+   "source": "food101"
+  },
+  "baklava": {
+   "name": "Baklava",
+   "serving": "1 piece",
+   "grams": 60,
+   "kcal": 250,
+   "protein_g": 4,
+   "carbs_g": 27,
+   "fat_g": 15,
+   "source": "food101"
+  },
+  "beef_carpaccio": {
+   "name": "Beef carpaccio",
+   "serving": "1 plate",
+   "grams": 100,
+   "kcal": 190,
+   "protein_g": 20,
+   "carbs_g": 2,
+   "fat_g": 11,
+   "source": "food101"
+  },
+  "beef_tartare": {
+   "name": "Beef tartare",
+   "serving": "1 portion",
+   "grams": 150,
+   "kcal": 330,
+   "protein_g": 28,
+   "carbs_g": 3,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "beet_salad": {
+   "name": "Beet salad",
+   "serving": "1 bowl",
+   "grams": 200,
+   "kcal": 180,
+   "protein_g": 5,
+   "carbs_g": 18,
+   "fat_g": 10,
+   "source": "food101"
+  },
+  "beignets": {
+   "name": "Beignets",
+   "serving": "3 pieces",
+   "grams": 100,
+   "kcal": 400,
+   "protein_g": 6,
+   "carbs_g": 45,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "bibimbap": {
+   "name": "Bibimbap",
+   "serving": "1 bowl",
+   "grams": 500,
+   "kcal": 600,
+   "protein_g": 25,
+   "carbs_g": 85,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "bread_pudding": {
+   "name": "Bread pudding",
+   "serving": "1 serving",
+   "grams": 150,
+   "kcal": 380,
+   "protein_g": 8,
+   "carbs_g": 55,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "breakfast_burrito": {
+   "name": "Breakfast burrito",
+   "serving": "1 burrito",
+   "grams": 250,
+   "kcal": 550,
+   "protein_g": 24,
+   "carbs_g": 48,
+   "fat_g": 28,
+   "source": "food101"
+  },
+  "bruschetta": {
+   "name": "Bruschetta",
+   "serving": "2 pieces",
+   "grams": 120,
+   "kcal": 220,
+   "protein_g": 6,
+   "carbs_g": 28,
+   "fat_g": 9,
+   "source": "food101"
+  },
+  "caesar_salad": {
+   "name": "Caesar salad",
+   "serving": "1 bowl",
+   "grams": 250,
+   "kcal": 400,
+   "protein_g": 12,
+   "carbs_g": 15,
+   "fat_g": 33,
+   "source": "food101"
+  },
+  "cannoli": {
+   "name": "Cannoli",
+   "serving": "1 piece",
+   "grams": 85,
+   "kcal": 300,
+   "protein_g": 7,
+   "carbs_g": 30,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "caprese_salad": {
+   "name": "Caprese salad",
+   "serving": "1 plate",
+   "grams": 200,
+   "kcal": 320,
+   "protein_g": 17,
+   "carbs_g": 6,
+   "fat_g": 25,
+   "source": "food101"
+  },
+  "carrot_cake": {
+   "name": "Carrot cake",
+   "serving": "1 slice",
+   "grams": 130,
+   "kcal": 480,
+   "protein_g": 5,
+   "carbs_g": 55,
+   "fat_g": 27,
+   "source": "food101"
+  },
+  "ceviche": {
+   "name": "Ceviche",
+   "serving": "1 cup",
+   "grams": 200,
+   "kcal": 220,
+   "protein_g": 28,
+   "carbs_g": 14,
+   "fat_g": 5,
+   "source": "food101"
+  },
+  "cheesecake": {
+   "name": "Cheesecake",
+   "serving": "1 slice",
+   "grams": 125,
+   "kcal": 400,
+   "protein_g": 7,
+   "carbs_g": 32,
+   "fat_g": 28,
+   "source": "food101"
+  },
+  "cheese_plate": {
+   "name": "Cheese plate",
+   "serving": "1 plate",
+   "grams": 100,
+   "kcal": 380,
+   "protein_g": 23,
+   "carbs_g": 2,
+   "fat_g": 31,
+   "source": "food101"
+  },
+  "chicken_curry": {
+   "name": "Chicken curry",
+   "serving": "1 cup",
+   "grams": 250,
+   "kcal": 400,
+   "protein_g": 28,
+   "carbs_g": 14,
+   "fat_g": 26,
+   "source": "food101"
+  },
+  "chicken_quesadilla": {
+   "name": "Chicken quesadilla",
+   "serving": "1 quesadilla",
+   "grams": 230,
+   "kcal": 620,
+   "protein_g": 34,
+   "carbs_g": 45,
+   "fat_g": 33,
+   "source": "food101"
+  },
+  "chicken_wings": {
+   "name": "Chicken wings",
+   "serving": "6 wings",
+   "grams": 200,
+   "kcal": 560,
+   "protein_g": 48,
+   "carbs_g": 2,
+   "fat_g": 40,
+   "source": "food101"
+  },
+  "chocolate_cake": {
+   "name": "Chocolate cake",
+   "serving": "1 slice",
+   "grams": 110,
+   "kcal": 420,
+   "protein_g": 5,
+   "carbs_g": 55,
+   "fat_g": 21,
+   "source": "food101"
+  },
+  "chocolate_mousse": {
+   "name": "Chocolate mousse",
+   "serving": "1 cup",
+   "grams": 120,
+   "kcal": 330,
+   "protein_g": 5,
+   "carbs_g": 26,
+   "fat_g": 24,
+   "source": "food101"
+  },
+  "churros": {
+   "name": "Churros",
+   "serving": "3 pieces",
+   "grams": 80,
+   "kcal": 340,
+   "protein_g": 4,
+   "carbs_g": 38,
+   "fat_g": 19,
+   "source": "food101"
+  },
+  "clam_chowder": {
+   "name": "Clam chowder",
+   "serving": "1 bowl",
+   "grams": 250,
+   "kcal": 250,
+   "protein_g": 10,
+   "carbs_g": 20,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "club_sandwich": {
+   "name": "Club sandwich",
+   "serving": "1 sandwich",
+   "grams": 280,
+   "kcal": 600,
+   "protein_g": 35,
+   "carbs_g": 45,
+   "fat_g": 30,
+   "source": "food101"
+  },
+  "crab_cakes": {
+   "name": "Crab cakes",
+   "serving": "2 cakes",
+   "grams": 150,
+   "kcal": 320,
+   "protein_g": 20,
+   "carbs_g": 12,
+   "fat_g": 21,
+   "source": "food101"
+  },
+  "creme_brulee": {
+   "name": "Crème brûlée",
+   "serving": "1 ramekin",
+   "grams": 130,
+   "kcal": 350,
+   "protein_g": 5,
+   "carbs_g": 30,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "croque_madame": {
+   "name": "Croque madame",
+   "serving": "1 sandwich",
+   "grams": 280,
+   "kcal": 680,
+   "protein_g": 38,
+   "carbs_g": 38,
+   "fat_g": 41,
+   "source": "food101"
+  },
+  "cup_cakes": {
+   "name": "Cupcakes",
+   "serving": "1 cupcake",
+   "grams": 70,
+   "kcal": 280,
+   "protein_g": 3,
+   "carbs_g": 40,
+   "fat_g": 12,
+   "source": "food101"
+  },
+  "deviled_eggs": {
+   "name": "Deviled eggs",
+   "serving": "4 halves",
+   "grams": 120,
+   "kcal": 250,
+   "protein_g": 13,
+   "carbs_g": 1,
+   "fat_g": 21,
+   "source": "food101"
+  },
+  "donuts": {
+   "name": "Donut",
+   "serving": "1 donut",
+   "grams": 65,
+   "kcal": 260,
+   "protein_g": 3,
+   "carbs_g": 31,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "dumplings": {
+   "name": "Dumplings",
+   "serving": "6 pieces",
+   "grams": 180,
+   "kcal": 340,
+   "protein_g": 15,
+   "carbs_g": 38,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "edamame": {
+   "name": "Edamame",
+   "serving": "1 cup",
+   "grams": 155,
+   "kcal": 190,
+   "protein_g": 17,
+   "carbs_g": 14,
+   "fat_g": 8,
+   "source": "food101"
+  },
+  "eggs_benedict": {
+   "name": "Eggs benedict",
+   "serving": "2 halves",
+   "grams": 300,
+   "kcal": 700,
+   "protein_g": 30,
+   "carbs_g": 35,
+   "fat_g": 48,
+   "source": "food101"
+  },
+  "escargots": {
+   "name": "Escargots",
+   "serving": "6 snails",
+   "grams": 90,
+   "kcal": 280,
+   "protein_g": 12,
+   "carbs_g": 2,
+   "fat_g": 25,
+   "source": "food101"
+  },
+  "falafel": {
+   "name": "Falafel",
+   "serving": "4 balls",
+   "grams": 100,
+   "kcal": 330,
+   "protein_g": 13,
+   "carbs_g": 32,
+   "fat_g": 18,
+   "source": "food101"
+  },
+  "filet_mignon": {
+   "name": "Filet mignon",
+   "serving": "1 steak",
+   "grams": 200,
+   "kcal": 450,
+   "protein_g": 56,
+   "carbs_g": 0,
+   "fat_g": 24,
+   "source": "food101"
+  },
+  "fish_and_chips": {
+   "name": "Fish and chips",
+   "serving": "1 plate",
+   "grams": 400,
+   "kcal": 900,
+   "protein_g": 40,
+   "carbs_g": 85,
+   "fat_g": 45,
+   "source": "food101"
+  },
+  "foie_gras": {
+   "name": "Foie gras",
+   "serving": "1 slice",
+   "grams": 60,
+   "kcal": 280,
+   "protein_g": 7,
+   "carbs_g": 2,
+   "fat_g": 26,
+   "source": "food101"
+  },
+  "french_fries": {
+   "name": "French fries",
+   "serving": "1 medium serving",
+   "grams": 120,
+   "kcal": 370,
+   "protein_g": 4,
+   "carbs_g": 48,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "french_onion_soup": {
+   "name": "French onion soup",
+   "serving": "1 bowl",
+   "grams": 350,
+   "kcal": 420,
+   "protein_g": 18,
+   "carbs_g": 35,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "french_toast": {
+   "name": "French toast",
+   "serving": "2 slices",
+   "grams": 160,
+   "kcal": 420,
+   "protein_g": 14,
+   "carbs_g": 48,
+   "fat_g": 19,
+   "source": "food101"
+  },
+  "fried_calamari": {
+   "name": "Fried calamari",
+   "serving": "1 plate",
+   "grams": 150,
+   "kcal": 400,
+   "protein_g": 22,
+   "carbs_g": 24,
+   "fat_g": 24,
+   "source": "food101"
+  },
+  "fried_rice": {
+   "name": "Fried rice",
+   "serving": "1 cup",
+   "grams": 200,
+   "kcal": 330,
+   "protein_g": 10,
+   "carbs_g": 46,
+   "fat_g": 12,
+   "source": "food101"
+  },
+  "frozen_yogurt": {
+   "name": "Frozen yogurt",
+   "serving": "1 cup",
+   "grams": 175,
+   "kcal": 220,
+   "protein_g": 6,
+   "carbs_g": 38,
+   "fat_g": 5,
+   "source": "food101"
+  },
+  "garlic_bread": {
+   "name": "Garlic bread",
+   "serving": "2 slices",
+   "grams": 80,
+   "kcal": 280,
+   "protein_g": 6,
+   "carbs_g": 32,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "gnocchi": {
+   "name": "Gnocchi",
+   "serving": "1 plate",
+   "grams": 250,
+   "kcal": 450,
+   "protein_g": 10,
+   "carbs_g": 70,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "greek_salad": {
+   "name": "Greek salad",
+   "serving": "1 bowl",
+   "grams": 250,
+   "kcal": 280,
+   "protein_g": 8,
+   "carbs_g": 14,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "grilled_cheese_sandwich": {
+   "name": "Grilled cheese sandwich",
+   "serving": "1 sandwich",
+   "grams": 140,
+   "kcal": 440,
+   "protein_g": 17,
+   "carbs_g": 34,
+   "fat_g": 26,
+   "source": "food101"
+  },
+  "grilled_salmon": {
+   "name": "Grilled salmon",
+   "serving": "1 fillet",
+   "grams": 180,
+   "kcal": 370,
+   "protein_g": 40,
+   "carbs_g": 0,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "guacamole": {
+   "name": "Guacamole",
+   "serving": "1/2 cup",
+   "grams": 120,
+   "kcal": 190,
+   "protein_g": 2,
+   "carbs_g": 10,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "gyoza": {
+   "name": "Gyoza",
+   "serving": "6 pieces",
+   "grams": 150,
+   "kcal": 300,
+   "protein_g": 12,
+   "carbs_g": 32,
+   "fat_g": 13,
+   "source": "food101"
+  },
+  "hamburger": {
+   "name": "Hamburger",
+   "serving": "1 burger",
+   "grams": 230,
+   "kcal": 550,
+   "protein_g": 30,
+   "carbs_g": 40,
+   "fat_g": 30,
+   "source": "food101"
+  },
+  "hot_and_sour_soup": {
+   "name": "Hot and sour soup",
+   "serving": "1 bowl",
+   "grams": 300,
+   "kcal": 180,
+   "protein_g": 10,
+   "carbs_g": 16,
+   "fat_g": 8,
+   "source": "food101"
+  },
+  "hot_dog": {
+   "name": "Hot dog",
+   "serving": "1 hot dog with bun",
+   "grams": 100,
+   "kcal": 290,
+   "protein_g": 11,
+   "carbs_g": 24,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "huevos_rancheros": {
+   "name": "Huevos rancheros",
+   "serving": "1 plate",
+   "grams": 350,
+   "kcal": 550,
+   "protein_g": 24,
+   "carbs_g": 45,
+   "fat_g": 30,
+   "source": "food101"
+  },
+  "hummus": {
+   "name": "Hummus",
+   "serving": "1/2 cup",
+   "grams": 120,
+   "kcal": 200,
+   "protein_g": 10,
+   "carbs_g": 17,
+   "fat_g": 11,
+   "source": "food101"
+  },
+  "ice_cream": {
+   "name": "Ice cream",
+   "serving": "1 cup",
+   "grams": 130,
+   "kcal": 270,
+   "protein_g": 5,
+   "carbs_g": 31,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "lasagna": {
+   "name": "Lasagna",
+   "serving": "1 piece",
+   "grams": 300,
+   "kcal": 500,
+   "protein_g": 28,
+   "carbs_g": 40,
+   "fat_g": 25,
+   "source": "food101"
+  },
+  "lobster_bisque": {
+   "name": "Lobster bisque",
+   "serving": "1 bowl",
+   "grams": 250,
+   "kcal": 330,
+   "protein_g": 10,
+   "carbs_g": 16,
+   "fat_g": 25,
+   "source": "food101"
+  },
+  "lobster_roll_sandwich": {
+   "name": "Lobster roll",
+   "serving": "1 roll",
+   "grams": 200,
+   "kcal": 450,
+   "protein_g": 25,
+   "carbs_g": 35,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "macaroni_and_cheese": {
+   "name": "Mac and cheese",
+   "serving": "1 cup",
+   "grams": 200,
+   "kcal": 450,
+   "protein_g": 17,
+   "carbs_g": 46,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "macarons": {
+   "name": "Macarons",
+   "serving": "2 cookies",
+   "grams": 30,
+   "kcal": 140,
+   "protein_g": 2,
+   "carbs_g": 20,
+   "fat_g": 6,
+   "source": "food101"
+  },
+  "miso_soup": {
+   "name": "Miso soup",
+   "serving": "1 bowl",
+   "grams": 250,
+   "kcal": 70,
+   "protein_g": 5,
+   "carbs_g": 7,
+   "fat_g": 3,
+   "source": "food101"
+  },
+  "mussels": {
+   "name": "Mussels",
+   "serving": "1 bowl",
+   "grams": 200,
+   "kcal": 400,
+   "protein_g": 40,
+   "carbs_g": 14,
+   "fat_g": 18,
+   "source": "food101"
+  },
+  "nachos": {
+   "name": "Nachos",
+   "serving": "1 plate",
+   "grams": 250,
+   "kcal": 700,
+   "protein_g": 22,
+   "carbs_g": 60,
+   "fat_g": 42,
+   "source": "food101"
+  },
+  "omelette": {
+   "name": "Omelette",
+   "serving": "3-egg omelette",
+   "grams": 200,
+   "kcal": 400,
+   "protein_g": 26,
+   "carbs_g": 3,
+   "fat_g": 31,
+   "source": "food101"
+  },
+  "onion_rings": {
+   "name": "Onion rings",
+   "serving": "8 rings",
+   "grams": 120,
+   "kcal": 400,
+   "protein_g": 5,
+   "carbs_g": 42,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "oysters": {
+   "name": "Oysters",
+   "serving": "6 oysters",
+   "grams": 85,
+   "kcal": 60,
+   "protein_g": 7,
+   "carbs_g": 3,
+   "fat_g": 2,
+   "source": "food101"
+  },
+  "pad_thai": {
+   "name": "Pad thai",
+   "serving": "1 plate",
+   "grams": 350,
+   "kcal": 650,
+   "protein_g": 25,
+   "carbs_g": 80,
+   "fat_g": 25,
+   "source": "food101"
+  },
+  "paella": {
+   "name": "Paella",
+   "serving": "1 plate",
+   "grams": 350,
+   "kcal": 550,
+   "protein_g": 30,
+   "carbs_g": 60,
+   "fat_g": 18,
+   "source": "food101"
+  },
+  "pancakes": {
+   "name": "Pancakes",
+   "serving": "3 pancakes",
+   "grams": 230,
+   "kcal": 520,
+   "protein_g": 14,
+   "carbs_g": 75,
+   "fat_g": 18,
+   "source": "food101"
+  },
+  "panna_cotta": {
+   "name": "Panna cotta",
+   "serving": "1 cup",
+   "grams": 130,
+   "kcal": 300,
+   "protein_g": 4,
+   "carbs_g": 22,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "peking_duck": {
+   "name": "Peking duck",
+   "serving": "1 serving",
+   "grams": 150,
+   "kcal": 500,
+   "protein_g": 28,
+   "carbs_g": 20,
+   "fat_g": 34,
+   "source": "food101"
+  },
+  "pho": {
+   "name": "Phở",
+   "serving": "1 bowl",
+   "grams": 600,
+   "kcal": 450,
+   "protein_g": 30,
+   "carbs_g": 55,
+   "fat_g": 10,
+   "source": "food101"
+  },
+  "pizza": {
+   "name": "Pizza",
+   "serving": "2 slices",
+   "grams": 210,
+   "kcal": 570,
+   "protein_g": 24,
+   "carbs_g": 66,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "pork_chop": {
+   "name": "Pork chop",
+   "serving": "1 chop",
+   "grams": 200,
+   "kcal": 420,
+   "protein_g": 50,
+   "carbs_g": 0,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "poutine": {
+   "name": "Poutine",
+   "serving": "1 plate",
+   "grams": 350,
+   "kcal": 740,
+   "protein_g": 20,
+   "carbs_g": 70,
+   "fat_g": 42,
+   "source": "food101"
+  },
+  "prime_rib": {
+   "name": "Prime rib",
+   "serving": "1 slice",
+   "grams": 280,
+   "kcal": 900,
+   "protein_g": 66,
+   "carbs_g": 0,
+   "fat_g": 70,
+   "source": "food101"
+  },
+  "pulled_pork_sandwich": {
+   "name": "Pulled pork sandwich",
+   "serving": "1 sandwich",
+   "grams": 250,
+   "kcal": 550,
+   "protein_g": 32,
+   "carbs_g": 50,
+   "fat_g": 23,
+   "source": "food101"
+  },
+  "ramen": {
+   "name": "Ramen",
+   "serving": "1 bowl",
+   "grams": 550,
+   "kcal": 550,
+   "protein_g": 25,
+   "carbs_g": 70,
+   "fat_g": 20,
+   "source": "food101"
+  },
+  "ravioli": {
+   "name": "Ravioli",
+   "serving": "1 plate",
+   "grams": 250,
+   "kcal": 420,
+   "protein_g": 18,
+   "carbs_g": 50,
+   "fat_g": 16,
+   "source": "food101"
+  },
+  "red_velvet_cake": {
+   "name": "Red velvet cake",
+   "serving": "1 slice",
+   "grams": 110,
+   "kcal": 430,
+   "protein_g": 4,
+   "carbs_g": 55,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "risotto": {
+   "name": "Risotto",
+   "serving": "1 plate",
+   "grams": 300,
+   "kcal": 480,
+   "protein_g": 12,
+   "carbs_g": 65,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "samosa": {
+   "name": "Samosa",
+   "serving": "2 pieces",
+   "grams": 120,
+   "kcal": 400,
+   "protein_g": 7,
+   "carbs_g": 44,
+   "fat_g": 22,
+   "source": "food101"
+  },
+  "sashimi": {
+   "name": "Sashimi",
+   "serving": "8 pieces",
+   "grams": 140,
+   "kcal": 200,
+   "protein_g": 32,
+   "carbs_g": 0,
+   "fat_g": 7,
+   "source": "food101"
+  },
+  "scallops": {
+   "name": "Scallops",
+   "serving": "5 scallops",
+   "grams": 150,
+   "kcal": 200,
+   "protein_g": 30,
+   "carbs_g": 8,
+   "fat_g": 5,
+   "source": "food101"
+  },
+  "seaweed_salad": {
+   "name": "Seaweed salad",
+   "serving": "1 cup",
+   "grams": 100,
+   "kcal": 110,
+   "protein_g": 1,
+   "carbs_g": 14,
+   "fat_g": 6,
+   "source": "food101"
+  },
+  "shrimp_and_grits": {
+   "name": "Shrimp and grits",
+   "serving": "1 bowl",
+   "grams": 350,
+   "kcal": 550,
+   "protein_g": 30,
+   "carbs_g": 40,
+   "fat_g": 30,
+   "source": "food101"
+  },
+  "spaghetti_bolognese": {
+   "name": "Spaghetti bolognese",
+   "serving": "1 plate",
+   "grams": 400,
+   "kcal": 600,
+   "protein_g": 30,
+   "carbs_g": 75,
+   "fat_g": 20,
+   "source": "food101"
+  },
+  "spaghetti_carbonara": {
+   "name": "Spaghetti carbonara",
+   "serving": "1 plate",
+   "grams": 350,
+   "kcal": 700,
+   "protein_g": 28,
+   "carbs_g": 75,
+   "fat_g": 32,
+   "source": "food101"
+  },
+  "spring_rolls": {
+   "name": "Spring rolls",
+   "serving": "2 rolls",
+   "grams": 130,
+   "kcal": 300,
+   "protein_g": 7,
+   "carbs_g": 30,
+   "fat_g": 17,
+   "source": "food101"
+  },
+  "steak": {
+   "name": "Steak",
+   "serving": "1 steak",
+   "grams": 250,
+   "kcal": 600,
+   "protein_g": 62,
+   "carbs_g": 0,
+   "fat_g": 38,
+   "source": "food101"
+  },
+  "strawberry_shortcake": {
+   "name": "Strawberry shortcake",
+   "serving": "1 slice",
+   "grams": 150,
+   "kcal": 380,
+   "protein_g": 5,
+   "carbs_g": 50,
+   "fat_g": 18,
+   "source": "food101"
+  },
+  "sushi": {
+   "name": "Sushi",
+   "serving": "8 pieces",
+   "grams": 250,
+   "kcal": 380,
+   "protein_g": 16,
+   "carbs_g": 70,
+   "fat_g": 4,
+   "source": "food101"
+  },
+  "tacos": {
+   "name": "Tacos",
+   "serving": "2 tacos",
+   "grams": 200,
+   "kcal": 420,
+   "protein_g": 22,
+   "carbs_g": 36,
+   "fat_g": 20,
+   "source": "food101"
+  },
+  "takoyaki": {
+   "name": "Takoyaki",
+   "serving": "6 balls",
+   "grams": 150,
+   "kcal": 320,
+   "protein_g": 12,
+   "carbs_g": 36,
+   "fat_g": 14,
+   "source": "food101"
+  },
+  "tiramisu": {
+   "name": "Tiramisu",
+   "serving": "1 slice",
+   "grams": 140,
+   "kcal": 420,
+   "protein_g": 7,
+   "carbs_g": 38,
+   "fat_g": 26,
+   "source": "food101"
+  },
+  "tuna_tartare": {
+   "name": "Tuna tartare",
+   "serving": "1 portion",
+   "grams": 150,
+   "kcal": 230,
+   "protein_g": 28,
+   "carbs_g": 5,
+   "fat_g": 11,
+   "source": "food101"
+  },
+  "waffles": {
+   "name": "Waffles",
+   "serving": "2 waffles",
+   "grams": 150,
+   "kcal": 430,
+   "protein_g": 10,
+   "carbs_g": 50,
+   "fat_g": 21,
+   "source": "food101"
+  },
+  "white_rice": {
+   "name": "White rice",
+   "serving": "1 cup cooked",
+   "grams": 160,
+   "kcal": 205,
+   "protein_g": 4,
+   "carbs_g": 45,
+   "fat_g": 0.4,
+   "source": "extra"
+  },
+  "brown_rice": {
+   "name": "Brown rice",
+   "serving": "1 cup cooked",
+   "grams": 195,
+   "kcal": 215,
+   "protein_g": 5,
+   "carbs_g": 45,
+   "fat_g": 1.8,
+   "source": "extra"
+  },
+  "banana": {
+   "name": "Banana",
+   "serving": "1 medium",
+   "grams": 118,
+   "kcal": 105,
+   "protein_g": 1.3,
+   "carbs_g": 27,
+   "fat_g": 0.4,
+   "source": "extra"
+  },
+  "apple": {
+   "name": "Apple",
+   "serving": "1 medium",
+   "grams": 182,
+   "kcal": 95,
+   "protein_g": 0.5,
+   "carbs_g": 25,
+   "fat_g": 0.3,
+   "source": "extra"
+  },
+  "boiled_egg": {
+   "name": "Boiled egg",
+   "serving": "1 large egg",
+   "grams": 50,
+   "kcal": 78,
+   "protein_g": 6,
+   "carbs_g": 0.6,
+   "fat_g": 5,
+   "source": "extra"
+  },
+  "fried_egg": {
+   "name": "Fried egg",
+   "serving": "1 large egg",
+   "grams": 46,
+   "kcal": 90,
+   "protein_g": 6,
+   "carbs_g": 0.4,
+   "fat_g": 7,
+   "source": "extra"
+  },
+  "chicken_breast": {
+   "name": "Chicken breast",
+   "serving": "1 grilled breast",
+   "grams": 170,
+   "kcal": 280,
+   "protein_g": 53,
+   "carbs_g": 0,
+   "fat_g": 6,
+   "source": "extra"
+  },
+  "white_bread": {
+   "name": "White bread",
+   "serving": "1 slice",
+   "grams": 30,
+   "kcal": 80,
+   "protein_g": 3,
+   "carbs_g": 15,
+   "fat_g": 1,
+   "source": "extra"
+  },
+  "oatmeal": {
+   "name": "Oatmeal",
+   "serving": "1 cup cooked",
+   "grams": 234,
+   "kcal": 160,
+   "protein_g": 6,
+   "carbs_g": 27,
+   "fat_g": 3,
+   "source": "extra"
+  },
+  "whole_milk": {
+   "name": "Whole milk",
+   "serving": "1 cup",
+   "grams": 244,
+   "kcal": 150,
+   "protein_g": 8,
+   "carbs_g": 12,
+   "fat_g": 8,
+   "source": "extra"
+  },
+  "black_coffee": {
+   "name": "Black coffee",
+   "serving": "1 cup",
+   "grams": 240,
+   "kcal": 2,
+   "protein_g": 0.3,
+   "carbs_g": 0,
+   "fat_g": 0,
+   "source": "extra"
+  },
+  "greek_yogurt": {
+   "name": "Greek yogurt",
+   "serving": "1 cup plain",
+   "grams": 200,
+   "kcal": 190,
+   "protein_g": 20,
+   "carbs_g": 8,
+   "fat_g": 10,
+   "source": "extra"
+  },
+  "peanut_butter": {
+   "name": "Peanut butter",
+   "serving": "2 tbsp",
+   "grams": 32,
+   "kcal": 190,
+   "protein_g": 7,
+   "carbs_g": 7,
+   "fat_g": 16,
+   "source": "extra"
+  },
+  "almonds": {
+   "name": "Almonds",
+   "serving": "1 handful",
+   "grams": 28,
+   "kcal": 165,
+   "protein_g": 6,
+   "carbs_g": 6,
+   "fat_g": 14,
+   "source": "extra"
+  },
+  "orange_juice": {
+   "name": "Orange juice",
+   "serving": "1 cup",
+   "grams": 248,
+   "kcal": 110,
+   "protein_g": 2,
+   "carbs_g": 26,
+   "fat_g": 0.5,
+   "source": "extra"
+  },
+  "soda": {
+   "name": "Soda",
+   "serving": "1 can",
+   "grams": 355,
+   "kcal": 140,
+   "protein_g": 0,
+   "carbs_g": 39,
+   "fat_g": 0,
+   "source": "extra"
+  }
+ }
+}

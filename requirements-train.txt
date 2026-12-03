@@ -1,0 +1,8 @@
+# Notebook / model training (use a GPU machine or Google Colab for real training)
+-r requirements.txt
+torch>=2.2
+torchvision>=0.17
+onnx>=1.15
+matplotlib>=3.8
+tqdm>=4.66
+jupyter

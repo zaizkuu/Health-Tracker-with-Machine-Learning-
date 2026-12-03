@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}History · Health Tracker{% endblock %}
+{% block content %}
+<div class="day-nav">
+  <a class="btn {{ 'btn-ghost' if n != 7 }}" href="{{ url_for('main.history', range=7) }}">7 days</a>
+  <a class="btn {{ 'btn-ghost' if n != 30 }}" href="{{ url_for('main.history', range=30) }}">30 days</a>
+  {% if avg_kcal %}<span class="muted">Average on logged days: <strong class="num">{{ avg_kcal }}</strong> kcal (target {{ target }})</span>{% endif %}
+</div>
+
+<section class="grid-2">
+  <div class="card">
+    <h2>Calories eaten per day</h2>
+    <div id="chart-calories" class="chart"></div>
+  </div>
+  <div class="card">
+    <h2>Weight (kg)</h2>
+    <div id="chart-weight" class="chart"></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Daily log</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Day</th><th>kcal</th><th>Protein</th><th>Carbs</th><th>Fat</th><th>Weight</th><th>Water</th><th>Steps</th><th>Sleep</th></tr></thead>
+      <tbody>
+        {% for d in days|reverse %}
+          <tr>
+            <td><a href="{{ url_for('main.dashboard', day=d.day) }}">{{ d.day }}</a></td>
+            <td class="num">{{ d.kcal or '—' }}</td>
+            <td class="num">{{ d.protein_g ~ ' g' if d.kcal else '—' }}</td>
+            <td class="num">{{ d.carbs_g ~ ' g' if d.kcal else '—' }}</td>
+            <td class="num">{{ d.fat_g ~ ' g' if d.kcal else '—' }}</td>
+            <td class="num">{{ d.weight_kg ~ ' kg' if d.weight_kg else '—' }}</td>
+            <td class="num">{{ d.water_ml ~ ' ml' if d.water_ml else '—' }}</td>
+            <td class="num">{{ d.steps or '—' }}</td>
+            <td class="num">{{ d.sleep_hours ~ ' h' if d.sleep_hours else '—' }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='app.js') }}"></script>
+<script>HT.initHistory({{ days|tojson }}, {{ target }});</script>{% endblock %}

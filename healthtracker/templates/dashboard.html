@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% macro bar(value, target, label, unit) -%}
+  {% set pct = (100 * value / target) if target else 0 %}
+  <div class="meter">
+    <div class="meter-head">
+      <span>{{ label }}</span>
+      <span class="num">{{ value|round|int }} / {{ target }} {{ unit }}</span>
+    </div>
+    <div class="meter-track"><div class="meter-fill {{ 'over' if pct > 100 }}" style="width: {{ [pct, 100]|min }}%"></div></div>
+  </div>
+{%- endmacro %}
+
+{% block content %}
+<div class="day-nav">
+  <a class="btn btn-ghost" href="{{ url_for('main.dashboard', day=prev_day) }}" aria-label="Previous day">←</a>
+  <form method="get"><input type="date" name="day" value="{{ day }}" onchange="this.form.submit()" aria-label="Day"></form>
+  <a class="btn btn-ghost" href="{{ url_for('main.dashboard', day=next_day) }}" aria-label="Next day">→</a>
+  {% if day != today %}<a class="btn btn-ghost" href="{{ url_for('main.dashboard') }}">Today</a>{% endif %}
+</div>
+
+{% if not profile %}
+<div class="callout">
+  Set up your <a href="{{ url_for('main.profile') }}">profile</a> to get a personal calorie target.
+  Using a default of 2,000 kcal for now.
+</div>
+{% endif %}
+
+<section class="grid-2">
+  <div class="card">
+    <h2>Calories</h2>
+    <div class="hero">
+      <div class="hero-number {{ 'is-over' if remaining < 0 }}">{{ remaining|abs }}</div>
+      <div class="hero-label">{{ 'kcal over budget ⚠️' if remaining < 0 else 'kcal remaining' }}</div>
+    </div>
+    <div class="equation">
+      <div><span class="num">{{ targets.calories }}</span><small>Goal</small></div>
+      <div>−</div>
+      <div><span class="num">{{ totals.kcal }}</span><small>Food</small></div>
+      <div>+</div>
+      <div><span class="num">{{ exercise }}</span><small>Exercise</small></div>
+    </div>
+    {{ bar(totals.kcal, budget, "Eaten", "kcal") }}
+    {{ bar(totals.protein_g, targets.protein_g, "Protein", "g") }}
+    {{ bar(totals.carbs_g, targets.carbs_g, "Carbs", "g") }}
+    {{ bar(totals.fat_g, targets.fat_g, "Fat", "g") }}
+    <div class="actions">
+      <a class="btn" href="{{ url_for('main.scan', day=day) }}">📷 Scan a meal</a>
+      <a class="btn btn-ghost" href="{{ url_for('main.add_manual', day=day) }}">+ Add manually</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Health</h2>
+    <div class="water">
+      <div class="meter-head">
+        <span>💧 Water</span>
+        <span class="num">{{ metrics.water_ml }} / {{ targets.water_ml }} ml</span>
+      </div>
+      <div class="meter-track"><div class="meter-fill water-fill" style="width: {{ [100 * metrics.water_ml / targets.water_ml, 100]|min }}%"></div></div>
+      <form method="post" action="{{ url_for('main.log_water') }}" class="water-buttons">
+        <input type="hidden" name="day" value="{{ day }}">
+        <button class="btn btn-ghost" name="ml" value="-250">−250</button>
+        <button class="btn btn-ghost" name="ml" value="250">+250 ml</button>
+        <button class="btn btn-ghost" name="ml" value="500">+500 ml</button>
+      </form>
+    </div>
+    <form method="post" action="{{ url_for('main.log_metrics') }}" class="metrics-form">
+      <input type="hidden" name="day" value="{{ day }}">
+      <label>⚖️ Weight (kg)<input type="number" name="weight_kg" step="0.1" min="20" max="400" value="{{ metrics.weight_kg or '' }}"></label>
+      <label>👟 Steps<input type="number" name="steps" min="0" max="200000" value="{{ metrics.steps or '' }}"></label>
+      <label>😴 Sleep (h)<input type="number" name="sleep_hours" step="0.25" min="0" max="24" value="{{ metrics.sleep_hours or '' }}"></label>
+      <label>🔥 Exercise (kcal)<input type="number" name="exercise_kcal" min="0" max="10000" value="{{ metrics.exercise_kcal or '' }}"></label>
+      <button class="btn">Save</button>
+    </form>
+    {% if targets.bmi %}
+      <p class="muted">BMI {{ targets.bmi }} · {{ targets.bmi_category }}</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="card">
+  <h2>Food log</h2>
+  {% for meal in meals %}
+    {% set items = by_meal[meal] %}
+    <div class="meal">
+      <div class="meal-head">
+        <h3>{{ meal|capitalize }}</h3>
+        <span class="num muted">{{ items|sum(attribute='kcal') }} kcal</span>
+        <a class="small-link" href="{{ url_for('main.add_manual', day=day, meal=meal) }}">+ add</a>
+      </div>
+      {% for f in items %}
+        <div class="food-row">
+          <div>
+            <div>{{ f.name }} {% if f.source == 'photo' %}<span class="badge" title="Recognised from a photo">📷 {{ (f.confidence * 100)|round|int }}%</span>{% endif %}</div>
+            <div class="muted small">{{ f.servings|qty }} serving{{ 's' if f.servings != 1 }} · P {{ f.protein_g|round|int }}g · C {{ f.carbs_g|round|int }}g · F {{ f.fat_g|round|int }}g</div>
+          </div>
+          <div class="num">{{ f.kcal }} kcal</div>
+          <form method="post" action="{{ url_for('main.delete_food', entry_id=f.id) }}">
+            <button class="icon-btn" aria-label="Delete {{ f.name }}" title="Delete">✕</button>
+          </form>
+        </div>
+      {% else %}
+        <div class="muted small empty">Nothing logged.</div>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</section>
+{% endblock %}
